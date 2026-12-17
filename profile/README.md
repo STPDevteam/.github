@@ -3,10 +3,12 @@ List of the repositories under AWEDev
 1. **world-fun-trade-app** (private)
    - Description: Mobile app to read finance content and trade from your own wallet. Feeds draw on published analysis, YouTube videos and X posts, and mentioned stocks, tokens or themes map to tradable assets on BNB Chain. Sign in with Apple or email; Privy creates an on-device embedded wallet. Cash is USDC on BNB Chain, and every swap and withdrawal is signed by this wallet.
    - Language: TypeScript
+   - Note: app.world.fun
 
 2. **worldfun-trade** (private)
    - Description: On-chain trade execution system for BSC, with a smart router (Kyber quote live, Binance Web3 stub)
    - Language: Python
+   - Note: app.world.fun
 
 3. **narrative-index-skill**
    - Description: AI Agent Skill for operating Polyvaults, a custodial Polymarket index platform covering asset-direction indexes, TACO NarrativeBasket and World Cup 2026 products
@@ -31,10 +33,12 @@ List of the repositories under AWEDev
 7. **wrapping-erc8004-x402-skill** (private)
    - Description: Agent skill that wraps an existing project into a discoverable, payable AI agent, with X402 crypto payments and ERC-8004 on-chain identity
    - Language: Markdown
+   - Note: x402.world.fun
 
 8. **x402-worldfun-backend** (private)
    - Description: Decentralized service launchpad backend built on the Coinbase x402 protocol
    - Language: TypeScript
+   - Note: x402.world.fun
 
 9. **AI-AGENT**
    - Description:  AI Agent with blockchain features
