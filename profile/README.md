@@ -1,3 +1,5 @@
+List of the repositories under AWEDev
+
 1. **world-fun-trade-app** (private)
    - Description: Mobile app to read finance content and trade from your own wallet. Feeds draw on published analysis, YouTube videos and X posts, and mentioned stocks, tokens or themes map to tradable assets on BNB Chain. Sign in with Apple or email; Privy creates an on-device embedded wallet. Cash is USDC on BNB Chain, and every swap and withdrawal is signed by this wallet.
    - Language: TypeScript
@@ -33,9 +35,6 @@
 8. **x402-worldfun-backend** (private)
    - Description: Decentralized service launchpad backend built on the Coinbase x402 protocol
    - Language: TypeScript
-
-List of the repositories under AWEDev
-
 
 9. **AI-AGENT**
    - Description:  AI Agent with blockchain features
